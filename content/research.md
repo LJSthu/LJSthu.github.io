@@ -16,6 +16,7 @@ title: Research
 * **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
   **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
   *Technical Report*, 2025.\
+  *ICLR'26: International Conference on Learning Representations*, 2026.\
    [paper](https://arxiv.org/abs/2508.11987) [data](https://huggingface.co/datasets/futurex-ai/Futurex-Online) [website](https://futurex-ai.github.io/) 
 
 * **LLM Swiss Round: Aggregating Multi-Benchmark Performance via Competitive Swiss-System Dynamics**\
@@ -29,6 +30,7 @@ title: Research
 * **FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning**\
   **Core Contributor**. ByteDance Seed, Columbia Business School.\
   *Technical Report*, 2025.\
+  *ICLR'26: International Conference on Learning Representations*, 2026.\
   *Reported in Minimax-M2 and Kimi-K2-thinking*\
    [paper](https://arxiv.org/abs/2509.13160)  [data](https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp) [website](https://randomtutu.github.io/FinSearchComp/)
 
@@ -52,8 +54,24 @@ title: Research
   Liya Zhu, Peizhuang Cong, Aowei Ji, Wenya Wu, Jiani Hou, Chunjie Wu, Xiang Gao, Jingkai Liu, Zhou Huan, Xuelei Sun, Yang Yang, Jianpeng Jiao, Liang Hu, Xinjie Chen, **Jiashuo Liu**, Jingzhe Ding, Tong Yang, Zaiyuan Wang, Ge Zhang, Wenhao Huang\
   [paper](https://arxiv.org/abs/2511.06346)
 
+
+## Publications
+* **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
+  **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
+  *Technical Report*, 2025.\
+  *ICLR'26: International Conference on Learning Representations*, 2026.\
+   [paper](https://arxiv.org/abs/2508.11987) [data](https://huggingface.co/datasets/futurex-ai/Futurex-Online) [website](https://futurex-ai.github.io/) 
+
+* **FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning**\
+  **Core Contributor**. ByteDance Seed, Columbia Business School.\
+  *Technical Report*, 2025.\
+  *ICLR'26: International Conference on Learning Representations*, 2026.\
+  *Reported in Minimax-M2 and Kimi-K2-thinking*\
+   [paper](https://arxiv.org/abs/2509.13160)  [data](https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp) [website](https://randomtutu.github.io/FinSearchComp/)
+
 * **DiscoX: Benchmarking Discourse-Level Translation task in Expert Domains**\
   **Contributor**. ByteDance Seed, Peking University\
+  *ICLR'26: International Conference on Learning Representations*, 2026.\
   [paper](https://www.arxiv.org/abs/2511.10984) [data](https://github.com/ByteDance-Seed/DiscoX)
 
 * **DRO: A Python Library for Distributionally Robust Optimization in Machine Learning**\
@@ -62,8 +80,6 @@ title: Research
   R&R at JMLR*, 2025.\
    [paper](https://arxiv.org/pdf/2505.23565) [code](https://github.com/namkoong-lab/dro)
 
-
-## Publications
 * **Towards Human-Guided, Data-Centric LLM Co-Pilots**\
   Evgeny Saveliev*, **Jiashuo Liu***, Nabeel Seedat*, Anders Boyd, Mihaela van der Schaar.\
   *ICLR'25 Workshop on Navigating and Addressing Data Problems for Foundation Models*.\

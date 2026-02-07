@@ -28,8 +28,8 @@ export default function Home() {
 
             <div className="mb-5 text-[15px] md:text-[16px] leading-7">
               <a href="https://seed.bytedance.com/en/" target="_blank" rel="noopener noreferrer">
-                ByteDance Seed Team
-              </a>
+                 ByteDance Seed Team
+              </a> (prev)
               <br />
               <a
                 href="https://seed.bytedance.com/en/topseed?view_from=homepage_tab"
@@ -37,7 +37,7 @@ export default function Home() {
                 rel="noopener noreferrer"
               >
                 Member of TopSeed Talent Program
-              </a>
+              </a> (prev)
             </div>
 
             {/* Contact Info：更小号、更统一 */}
@@ -48,9 +48,9 @@ export default function Home() {
                   liujiashuo77@gmail.com
                 </span>
               </p>
-              <p>
+              {/* <p>
                 <span className="font-medium"><b>Address</b></span>: DingHao (DH-B), Beijing, China
-              </p>
+              </p> */}
             </div>
 
             {/* Social Media Icons：统一 hover 深蓝 + 焦点环；更紧凑间距 */}
@@ -122,7 +122,7 @@ export default function Home() {
             [&_a]:text-blue-800 [&_a:hover]:text-blue-900 [&_a:visited]:text-blue-700
           "
         >
-          I work on LLM Eval & Data. <br></br><br></br>
+          I work on LLM Eval & Synthetic Data. <br></br><br></br>
 
           I was a Research Scientist at ByteDance Seed, as a member of <span className="font-medium">TopSeed</span>{' '}
           Program, working with{' '}
