@@ -3,15 +3,16 @@ title: Research
 ---
 
 ## Research interests
-- **Next-Gen LLM Evaluation**: Design (1) algorithms to efficiently and reliably assess LLM's true capabilities, and (2) benchmarks with completely no data contamination for reliable LLM evaluation
-- **Data-Centric AI**: Design scalable algorithms to understand data properties for RL
+- **Next-Gen LLM Evaluation**
 - *Previous Interests*: Out-of-Distribution Generalization, Distributionally Robust Optimization
 
 ## Recent Highlights
-* **Seed1.8 Model Card: Towards Generalized Real-World Agency**\
-  **ByteDance Seed** (core contributor to the Seed Evaluation System)\
-  *Technical Report*, 2025.\
-  [paper](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf)
+
+* **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
+  Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, **Jiashuo Liu**†, James Zou†\
+  *Technical Report*, 2026.\
+   [paper](https://arxiv.org/pdf/2605.13909)  [website](https://terms-bench.github.io)
+
 
 * **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
   **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
@@ -19,13 +20,6 @@ title: Research
   *ICLR'26: International Conference on Learning Representations*, 2026.\
    [paper](https://arxiv.org/abs/2508.11987) [data](https://huggingface.co/datasets/futurex-ai/Futurex-Online) [website](https://futurex-ai.github.io/) 
 
-* **LLM Swiss Round: Aggregating Multi-Benchmark Performance via Competitive Swiss-System Dynamics**\
-  **Jiashuo Liu**, Jiayun Wu, Chunjie Wu, Jingkai Liu, Zaiyuan Wang, Huan Zhou, Wenhao Huang, Hongseok Namkoong\
-   [paper](https://arxiv.org/pdf/2512.21010)
-
-* **Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning**\
-  Jiayun Wu, **Jiashuo Liu**†, Zhiyuan Zeng, Tianyang Zhan, Tianle Cai, Wenhao Huang\
-   [paper](https://arxiv.org/pdf/2512.19920)
 
 * **FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning**\
   **Core Contributor**. ByteDance Seed, Columbia Business School.\
@@ -34,8 +28,28 @@ title: Research
   *Reported in Minimax-M2 and Kimi-K2-thinking*\
    [paper](https://arxiv.org/abs/2509.13160)  [data](https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp) [website](https://randomtutu.github.io/FinSearchComp/)
 
+* **Seed1.8 Model Card: Towards Generalized Real-World Agency**\
+  **ByteDance Seed** (core contributor to the Seed Evaluation System)\
+  *Technical Report*, 2025.\
+  [paper](https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf)
+
+
 
 ## Recent Preprints
+
+* **Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies**\
+  **Contributor**. Shanghai Jiao Tong University, ByteDance, MIT, Tsinghua University\
+   [paper](https://arxiv.org/pdf/2605.03596) [data](https://huggingface.co/Workspace-Bench/datasets)
+
+
+* **LLM Swiss Round: Aggregating Multi-Benchmark Performance via Competitive Swiss-System Dynamics**\
+  **Jiashuo Liu**, Jiayun Wu, Chunjie Wu, Jingkai Liu, Zaiyuan Wang, Huan Zhou, Wenhao Huang, Hongseok Namkoong\
+   [paper](https://arxiv.org/pdf/2512.21010)
+
+
+* **Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning**\
+  Jiayun Wu, **Jiashuo Liu**†, Zhiyuan Zeng, Tianyang Zhan, Tianle Cai, Wenhao Huang\
+   [paper](https://arxiv.org/pdf/2512.19920)
 
 * **CryptoBench: A Dynamic Benchmark for Expert-Level Evaluation of LLM Agents in Cryptocurrency**\
   **Core Contributor**. Princeton University etc.\
@@ -56,6 +70,17 @@ title: Research
 
 
 ## Publications
+
+* **The Generalization Spectrum: A Chromatographic Approach to Evaluating Learning Algorithms**\
+  Jinghan Zhang, Zerui Cheng, Shiqi Chen, Ge Zhang, Wenhao Huang, **Jiashuo Liu**, Junxian He, Tianle Cai\
+  *ICML'26: International Conference on Machine Learning*, 2026.\
+  
+
+* **WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints**\
+  **Contributor**. ByteDance Seed, Humanlaya Data\
+  *ICML'26: International Conference on Machine Learning*, 2026.\
+  [paper](https://arxiv.org/pdf/2602.08367) 
+
 * **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
   **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
   *Technical Report*, 2025.\
@@ -178,7 +203,7 @@ title: Research
 
 * **On the Need of a Modeling Language for Distribution Shifts: Illustrations on Tabular Datasets**\
   **Jiashuo Liu***, Tianyu Wang*, Peng Cui, Hongseok Namkoong.\
-  *INFORMS'24 Workshop on Data Science (full paper, 2024); NeurIPS'23 Datasets & Benchmarks (2023); Major Revision at Management Science*.\
+  *Management Science (2026); INFORMS'24 Workshop on Data Science (full paper, 2024); NeurIPS'23 Datasets & Benchmarks (2023)*.\
   *Selected as the Favorite Paper by Two Sigma (9/3500)*\
    [paper](https://arxiv.org/abs/2307.05284) [code](https://github.com/namkoong-lab/whyshift) [website](https://www.twosigma.com/articles/neurips-2023-our-favorite-papers-on-llms-statistical-learning-and-more/)
 

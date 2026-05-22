@@ -122,76 +122,10 @@ export default function Home() {
             [&_a]:text-blue-800 [&_a:hover]:text-blue-900 [&_a:visited]:text-blue-700
           "
         >
-          I work on LLM Eval & Synthetic Data. <br></br><br></br>
-
-          I was a Research Scientist at ByteDance Seed, as a member of <span className="font-medium">TopSeed</span>{' '}
-          Program, working with{' '}
-          <a href="https://scholar.google.com/citations?user=OdE3MsQAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer">
-            Wenhao Huang
-          </a>
-          . I received my Ph.D. from the Department of Computer Science and Technology at Tsinghua University, advised by Professors{' '}
-          <a href="https://pengcui.thumedialab.com/" target="_blank" rel="noopener noreferrer">
-            Peng Cui
-          </a>{' '}
-          and{' '}
-          <a href="https://www.sem.tsinghua.edu.cn/en/info/1219/6985.htm" target="_blank" rel="noopener noreferrer">
-            Bo Li
-          </a>
-          . Previously, I was a visiting student researcher at Stanford University, working with Professor{' '}
-          <a href="https://web.stanford.edu/~jblanche/" target="_blank" rel="noopener noreferrer">
-            Jose Blanchet
-          </a>
-          ; and at the Cambridge Centre for AI in Medicine, working with Professor{' '}
-          <a href="https://www.vanderschaar-lab.com/prof-mihaela-van-der-schaar/" target="_blank" rel="noopener noreferrer">
-            Mihaela van der Schaar. 
-          </a>
-          I obtained my Bachelor's degree from Tsinghua University.
+          I work on LLM Evaluation & Synthetic Data. <br></br><br></br>
         </p>
 
-        {/* Research */}
-        {/* <hr className="mb-4 border-gray-100  mt-6"/> */}
-        <h2 className="text-2xl md:text-2xl font-semibold tracking-tight mt-6 md:mt-6 mb-1">
-          Research
-        </h2>
-        <div
-          className="
-            text-[15px] md:text-[17px] leading-snug mb-5
-            text-slate-900
-            [&_a]:underline-offset-4
-            [&_a]:text-blue-800 [&_a:hover]:text-blue-900 [&_a:visited]:text-blue-700
-          "
-        >
-          I focus on building next-generation LLM evaluation systems and large-scale, data-centric AI. I believe LLM evaluation should be <b>reliable</b>, <b>efficient</b>, and <b>anchored in realistic real-world tasks</b>, and it must rest on a deep understanding of data.
-          I contribute to the Seed Evaluation System at ByteDance Seed (part of my insights are demonstrated in <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/research/Seed-1.8-Modelcard.pdf">Seed1.8 Model Card</a>). <br></br><br></br>
-          Specific topics include:
-          <ol
-            className="
-              list-decimal pl-5 md:pl-6 text-[15px] md:text-[16px] text-slate-900
-              marker:text-blue-900 marker:font-semibold
-              [&>li]:leading-[1.35]                 /* 单个 li 内多行更紧 */
-              [&>li:not(:first-child)]:mt-[4px]     /* li 之间更紧 */
-              [&>li>p]:m-0 [&>li>p]:leading-[1.35]  /* li 里的 <p> 去 margin，行距同步 */
-              [&>li>div]:m-0 [&>li>div]:leading-[1.35]
-              [&_a]:underline-offset-4
-              [&_a]:text-blue-800 hover:[&_a]:text-blue-900 visited:[&_a]:text-blue-700
-            "
-          >
-            <li><b>Reliable LLM Eval</b>: We design new perturbation algorithms and future prediction tasks with completely no data contamination to reliably assess the true capabilities of Agentic LLMs.
-              Together with Prof. <a href="https://ece.princeton.edu/people/mengdi-wang">Mengdi Wang</a>, our <a href="https://futurex-ai.github.io/">FutureX project</a>,described by Elon Musk as the "Best Measure of Intelligence"(<a href="https://x.com/elonmusk/status/1963877113049580023">media</a>), has received over 100 million views on X(Twitter).
-              Following this line, we release <a href="https://arxiv.org/pdf/2512.00417v2">CryptoBench</a> for expert-level tasks in cryptocurrency domains. Also, we design <a href="https://arxiv.org/pdf/2512.21010">LLM Swiss Round</a> to give a holistic ranking of leading LLMs.
-              
-            </li>
-            <li><b>Efficient LLM Eval</b>: We design algorithms to efficiently and accurately evaluate LLM's performance.</li>
-            <li><b>Realistic LLM Eval</b>: We use realistic, professional and valuable tasks to benchmark LLM's true value in helping with daily works. Together with Prof. <a href="https://hsnamkoong.github.io/publications/">Hongseok Namkoong</a>, our <a href="https://arxiv.org/abs/2509.13160">FinSearchComp</a> has received over 20 million views on X(Twitter), and is recently adopted in MiniMax-M2's report and Kimi-K2-Thinking's report.
-            </li>
-            <li><b>LLM Calibration</b>: We design <a href="https://arxiv.org/pdf/2512.19920">Behaviorally Calibrated-RL</a> to calibrate LLM's confidence estimation, enabling LLM's to say "I don't know".</li>
-          </ol>
-        </div>
-
-        <b>Current Academic Collaborators</b>:<br></br> <a href="https://joseblanchet.com/">Jose Blanchet</a> (Stanford MS&E), <a href="https://candes.su.domains/">Emmanuel Candès</a> (Stanford Statistics), <a href="https://hsnamkoong.github.io/publications/">Hongseok Namkoong</a> (Columbia DRO), <a href="https://www.vanderschaar-lab.com/prof-mihaela-van-der-schaar/">Mihaela van der Schaar</a> (Cambridge CCAIM), and <a href="https://ece.princeton.edu/people/mengdi-wang">Mengdi Wang</a> (Princeton ECE). <br></br>
-        <b>Current Interns</b>:<br></br> <a href="https://www.zerui-cheng.com/">Zerui Cheng</a> (Princeton University, reliable evaluation), <a href="https://scholar.google.com/citations?user=sjkLXR4AAAAJ&hl=en">Jiayun Wu</a> (CMU, LLM calibration)
-      
-      <h2 className="text-2xl md:text-2xl font-semibold tracking-tight mt-6 md:mt-8 mb-2">
+      {/* <h2 className="text-2xl md:text-2xl font-semibold tracking-tight mt-6 md:mt-8 mb-2">
           Education/Experience
         </h2>
         <div
@@ -206,9 +140,9 @@ export default function Home() {
             className="
               list-decimal pl-5 md:pl-6 text-[15px] md:text-[16px] text-slate-900
               marker:text-blue-900 marker:font-semibold
-              [&>li]:leading-[1.35]                 /* 单个 li 内多行更紧 */
-              [&>li:not(:first-child)]:mt-[4px]     /* li 之间更紧 */
-              [&>li>p]:m-0 [&>li>p]:leading-[1.35]  /* li 里的 <p> 去 margin，行距同步 */
+              [&>li]:leading-[1.35]                 
+              [&>li:not(:first-child)]:mt-[4px]     
+              [&>li>p]:m-0 [&>li>p]:leading-[1.35]  
               [&>li>div]:m-0 [&>li>div]:leading-[1.35]
               [&_a]:underline-offset-4
               [&_a]:text-blue-800 hover:[&_a]:text-blue-900 visited:[&_a]:text-blue-700
@@ -220,7 +154,7 @@ export default function Home() {
             <li>2024/6-2024/11: Visiting Student Researcher at the University of Cambridge</li>
             <li>2023/10-2024/3: Visiting Student Researcher at Stanford University</li>
           </ul>
-        </div>
+        </div> */}
         
         {/* Footer */}
         <hr className="mb-4 border-gray-100  mt-6"/>
