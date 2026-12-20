@@ -676,6 +676,25 @@ export default function OodBlogClient() {
           </section>
         </article>
       )}
+
+      <footer className="mt-12 pt-6 border-t border-[var(--hair)] flex flex-wrap items-center justify-between gap-4 text-[14px] no-print">
+        <Link
+          href="/blog"
+          className="text-[var(--mute)] hover:text-[var(--ink)] transition-colors no-underline"
+        >
+          ← {lang === "zh" ? "全部文章" : "All writing"}
+        </Link>
+
+        <a
+          href="https://x.com/liujiashuo77/status/2134673348743532868"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 font-medium text-[var(--ink)] hover:text-[var(--accent)] transition-colors no-underline"
+        >
+          <span>{lang === "zh" ? "在 X 上参与讨论" : "Discuss on X"}</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </footer>
     </div>
   );
 }
