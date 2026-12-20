@@ -30,8 +30,8 @@ export default function OodBlogClient() {
     const isZh = lang === "zh";
     document.documentElement.lang = isZh ? "zh-CN" : "en";
     document.title = isZh
-      ? "OOD 泛化并没有死，它活在数据里 — 刘家硕"
-      : "OOD Generalization Didn't Die. It Lives On in Data. — Jiashuo Liu";
+      ? "OOD 泛化并没有死，它活在大模型数据里 — 刘家硕"
+      : "OOD Generalization Didn't Die. It Lives On in LLM Data. — Jiashuo Liu";
     try {
       window.localStorage.setItem("blog_lang", lang);
     } catch {
@@ -91,7 +91,7 @@ export default function OodBlogClient() {
         <article className="editorial-prose text-[16.5px] leading-[1.78]">
           <header className="mb-10">
             <h1 className="font-editorial font-medium text-[34px] sm:text-[46px] leading-[1.12] tracking-[-0.02em] text-[var(--ink)] m-0 mb-4 [text-wrap:pretty]">
-              OOD Generalization Didn&apos;t Die. It Lives On in Data.
+              OOD Generalization Didn&apos;t Die. It Lives On in LLM Data.
             </h1>
             <p className="text-[14.5px] text-[var(--mute)] !mb-6">
               Jiashuo Liu · December 20, 2026
@@ -406,7 +406,7 @@ export default function OodBlogClient() {
         <article className="editorial-prose lang-zh">
           <header className="mb-10">
             <h1 className="font-editorial-zh font-semibold text-[30px] sm:text-[42px] leading-[1.24] tracking-[-0.01em] text-[var(--ink)] m-0 mb-4 [text-wrap:pretty]">
-              OOD 泛化并没有死，它活在数据里
+              OOD 泛化并没有死，它活在大模型数据里
             </h1>
             <p className="text-[14.5px] text-[var(--mute)] !mb-6">
               刘家硕 · 2026 年 12 月 20 日

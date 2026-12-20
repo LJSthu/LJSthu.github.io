@@ -3,11 +3,11 @@ import SiteShell from "@/components/SiteShell";
 import OodBlogClient from "./OodBlogClient";
 
 export const metadata: Metadata = {
-  title: "OOD Generalization Didn't Die. It Lives On in Data.",
+  title: "OOD Generalization Didn't Die. It Lives On in LLM Data.",
   description:
     "OOD research faded because we kept trying to fix a data problem with algorithms. Looking back, a lot of what people do with LLM data and evals today lines up closely with X-shift vs. Y|X-shift.",
   openGraph: {
-    title: "OOD Generalization Didn't Die. It Lives On in Data.",
+    title: "OOD Generalization Didn't Die. It Lives On in LLM Data.",
     description:
       "OOD research faded because we kept trying to fix a data problem with algorithms. Looking back, today's LLM data and eval practices line up closely with X-shift vs. Y|X-shift.",
     type: "article",
@@ -15,19 +15,19 @@ export const metadata: Metadata = {
     authors: ["Jiashuo Liu"],
     images: [
       {
-        url: "/images/blog/ood-lives-on-in-data/fig2_x_vs_yx_shift.jpg",
-        width: 1344,
-        height: 756,
-        alt: "Comparing Distribution Shifts in LLMs: X-Shift vs Y|X-Shift",
+        url: "/images/blog/ood-lives-on-in-data/cover_llm_data.jpg",
+        width: 2000,
+        height: 800,
+        alt: "OOD Generalization Didn't Die. It Lives On in LLM Data.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "OOD Generalization Didn't Die. It Lives On in Data.",
+    title: "OOD Generalization Didn't Die. It Lives On in LLM Data.",
     description:
       "OOD research faded because we kept trying to fix a data problem with algorithms. Today's LLM data and eval practices line up closely with X-shift vs. Y|X-shift.",
-    images: ["/images/blog/ood-lives-on-in-data/fig2_x_vs_yx_shift.jpg"],
+    images: ["/images/blog/ood-lives-on-in-data/cover_llm_data.jpg"],
   },
 };
 

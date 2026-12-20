@@ -17,8 +17,8 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     date: "December 20, 2026",
     dateShort: "Dec 2026",
     dateZh: "2026 年 12 月 20 日",
-    title: "OOD Generalization Didn't Die. It Lives On in Data.",
-    titleZh: "OOD 泛化并没有死，它活在数据里",
+    title: "OOD Generalization Didn't Die. It Lives On in LLM Data.",
+    titleZh: "OOD 泛化并没有死，它活在大模型数据里",
     summary:
       "OOD research faded because we kept trying to fix a data problem with algorithms. Looking back, today's LLM data and eval practices line up closely with X-shift vs. Y|X-shift.",
     summaryZh:
