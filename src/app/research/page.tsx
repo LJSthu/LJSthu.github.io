@@ -1,24 +1,36 @@
-import Navigation from '@/components/Navigation';
-import MarkdownContent from '@/components/MarkdownContent';
-import { getMarkdownContent } from '@/lib/markdown';
+import type { Metadata } from "next";
+import SiteShell from "@/components/SiteShell";
+import MarkdownContent from "@/components/MarkdownContent";
+import { getMarkdownContent } from "@/lib/markdown";
+
+export const metadata: Metadata = {
+  title: "Research",
+  description:
+    "Publications and preprints by Jiashuo Liu on LLM evaluation, synthetic data, out-of-distribution generalization, and distributionally robust optimization.",
+};
 
 export default function ResearchPage() {
-  const { content } = getMarkdownContent('research');
+  const { content } = getMarkdownContent("research");
 
   return (
-    <div className="min-h-screen bg-white">
-      <div className="container mx-auto px-8 py-12 max-w-4xl">
-        <Navigation currentPage="Research" />
-        <MarkdownContent content={content} />
-
-        {/* <p className="text-sm text-gray-600 mt-12">
-          Template adapted from{' '}
-          <a href="https://www.cs.princeton.edu/~danqic" className="text-blue-600 hover:underline">
-            Danqi Chen
+    <SiteShell currentPage="Research">
+      <header className="mb-8">
+        <h1 className="font-editorial text-[34px] sm:text-[40px] font-medium leading-[1.15] tracking-[-0.02em] text-[var(--ink)] mb-2.5">
+          Research
+        </h1>
+        <p className="text-[14.5px] text-[var(--mute)] m-0">
+          * equal contribution · † corresponding author ·{" "}
+          <a
+            href="https://scholar.google.com/citations?user=b7bpt5MAAAAJ&hl=en&oi=ao"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="editorial-link"
+          >
+            Google Scholar
           </a>
-          's.
-        </p> */}
-      </div>
-    </div>
+        </p>
+      </header>
+      <MarkdownContent content={content} variant="bibliography" />
+    </SiteShell>
   );
 }

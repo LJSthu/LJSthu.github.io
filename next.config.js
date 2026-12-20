@@ -44,6 +44,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
+  trailingSlash: true,
   basePath: '',         // 不要有前缀
   assetPrefix: undefined,
 

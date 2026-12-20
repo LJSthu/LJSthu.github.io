@@ -1,24 +1,27 @@
-import Navigation from '@/components/Navigation';
-import MarkdownContent from '@/components/MarkdownContent';
-import { getMarkdownContent } from '@/lib/markdown';
+import type { Metadata } from "next";
+import SiteShell from "@/components/SiteShell";
+import MarkdownContent from "@/components/MarkdownContent";
+import { getMarkdownContent } from "@/lib/markdown";
+
+export const metadata: Metadata = {
+  title: "Misc",
+  description: "Awards, honors, academic service, and teaching by Jiashuo Liu.",
+};
 
 export default function MiscPage() {
-  const { content } = getMarkdownContent('misc');
+  const { content } = getMarkdownContent("misc");
 
   return (
-    <div className="min-h-screen bg-white">
-      <div className="container mx-auto px-8 py-12 max-w-4xl">
-        <Navigation currentPage="Miscellanea" />
-        <MarkdownContent content={content} />
-
-        {/* <p className="text-sm text-gray-600 mt-12">
-          Template adapted from{' '}
-          <a href="https://www.cs.princeton.edu/~danqic" className="text-blue-600 hover:underline">
-            Danqi Chen
-          </a>
-          's.
-        </p> */}
-      </div>
-    </div>
+    <SiteShell currentPage="Misc">
+      <header className="mb-8">
+        <h1 className="font-editorial text-[34px] sm:text-[40px] font-medium leading-[1.15] tracking-[-0.02em] text-[var(--ink)] mb-2.5">
+          Miscellanea
+        </h1>
+        <p className="text-[14.5px] text-[var(--mute)] m-0">
+          Awards, academic service, and teaching.
+        </p>
+      </header>
+      <MarkdownContent content={content} />
+    </SiteShell>
   );
 }

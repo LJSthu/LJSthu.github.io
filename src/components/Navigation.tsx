@@ -1,51 +1,56 @@
-import Link from 'next/link';
+import Link from "next/link";
+
+export type NavSection = "Home" | "Research" | "Blog" | "Talks" | "Misc";
 
 interface NavigationProps {
-  currentPage: string;
+  currentPage: NavSection;
 }
 
-export default function Navigation({ currentPage }: NavigationProps) {
-  const pages = [
-    { name: 'Home', path: '/' },
-    { name: 'Research', path: '/research' },
-    { name: 'Talks', path: '/talks' },
-    // { name: 'Teaching', path: '/teaching' },
-    { name: 'Miscellanea', path: '/misc' },
-  ];
+const NAV_ITEMS: { name: NavSection; label: string; path: string }[] = [
+  { name: "Home", label: "Home", path: "/" },
+  { name: "Research", label: "Research", path: "/research" },
+  { name: "Blog", label: "Blog", path: "/blog" },
+  { name: "Talks", label: "Talks", path: "/talks" },
+  { name: "Misc", label: "Misc", path: "/misc" },
+];
 
+export default function Navigation({ currentPage }: NavigationProps) {
   return (
-    <>
-      <hr className="mb-4 border-gray-100" />
-      <nav aria-label="Primary" className="mb-4">
-        {/* 小屏允许横向滚动，避免挤换行；到 sm 及以上恢复正常 */}
-        <div className="overflow-x-auto sm:overflow-visible -mx-4 px-4">
-          {/* 小屏不换行（配合滚动）；sm 及以上允许换行 */}
-          <ol className="flex items-center flex-nowrap sm:flex-wrap gap-3 sm:gap-4 text-base sm:text-2xl">
-            {pages.map((page) => {
-              const isActive = currentPage === page.name;
-              return (
-                <li
-                  key={page.path}
-                  className="relative pl-3 first:pl-0 before:content-['/'] first:before:content-[''] before:absolute before:left-0 before:font-bold"
-                >
-                  {isActive ? (
-                    <span className="font-bold">{page.name}</span>
-                  ) : (
-                    <Link
-                      href={page.path}
-                      className="font-bold text-blue-800 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500"
-                      aria-current={isActive ? 'page' : undefined}
-                    >
-                      {page.name}
-                    </Link>
-                  )}
-                </li>
-              );
-            })}
-          </ol>
+    <header className="border-b border-[var(--hair)] pb-4 mb-10 md:mb-12">
+      <nav
+        aria-label="Primary"
+        className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3"
+      >
+        <Link
+          href="/"
+          className="group inline-flex items-baseline gap-2 text-[15px] font-medium tracking-[-0.01em] text-[var(--ink)] no-underline hover:opacity-80 transition-opacity"
+        >
+          <span>Jiashuo Liu</span>
+          <span className="font-editorial-zh text-[13.5px] font-normal text-[var(--mute)]">
+            刘家硕
+          </span>
+        </Link>
+
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[14px]">
+          {NAV_ITEMS.map((item) => {
+            const isActive = currentPage === item.name;
+            return (
+              <Link
+                key={item.path}
+                href={item.path}
+                aria-current={isActive ? "page" : undefined}
+                className={
+                  isActive
+                    ? "font-medium text-[var(--ink)] no-underline relative after:content-[''] after:block after:h-[1.5px] after:bg-[var(--accent)] after:mt-[2px] after:rounded-full"
+                    : "text-[var(--mute)] hover:text-[var(--ink)] no-underline transition-colors pb-[3.5px]"
+                }
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </div>
       </nav>
-      <hr className="mb-6 border-gray-100" />
-    </>
+    </header>
   );
 }

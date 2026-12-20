@@ -1,101 +1,105 @@
-'use client';
+"use client";
 
-import ReactMarkdown from 'react-markdown';
-import remarkGfm from 'remark-gfm';
-import type { Components } from 'react-markdown';
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+import type { Components } from "react-markdown";
 
 interface MarkdownContentProps {
   content: string;
+  variant?: "bibliography" | "default";
 }
 
-// Button color mapping based on link text - exact colors from original site
-const getLinkButtonClass = (text: string): string => {
-  const lowerText = text.toLowerCase();
+const PILL_KEYWORDS = [
+  "abstract",
+  "arxiv",
+  "code",
+  "slides",
+  "poster",
+  "paper",
+  "data",
+  "website",
+];
 
-  if (lowerText === 'abstract') {
-    return 'bg-[#eaad51] hover:bg-[#d99940] text-white';
-  } else if (lowerText === 'arxiv') {
-    return 'bg-[#5dbfd8] hover:bg-[#4aafca] text-white';
-  } else if (lowerText === 'code') {
-    return 'bg-[#e09a8e] hover:bg-[#d1897d] text-white';
-  } else if (lowerText.includes('slides') || lowerText.includes('poster')) {
-    return 'bg-[#cadbe0] hover:bg-[#b9cad0] text-gray-800';
-  } else if (lowerText === 'paper') {
-    return 'bg-[#428bca] hover:bg-[#428bca] text-white';
-  } else if (lowerText === 'data') {
-    return 'bg-[#ed8b84] hover:bg-[#ed8b84] text-white';
-  } else if (lowerText === 'website') {
-    return 'bg-[#73a895] hover:bg-[#73a895] text-white';
-  }
+export default function MarkdownContent({
+  content,
+  variant = "default",
+}: MarkdownContentProps) {
+  const isBib = variant === "bibliography";
 
-  // Default button style
-  return 'bg-gray-500 hover:bg-gray-600 text-white';
-};
-
-export default function MarkdownContent({ content }: MarkdownContentProps) {
   const components: Components = {
     h2: ({ children }) => (
-      <h2 className="text-2xl font-normal mb-2 mt-6">{children}</h2>
+      <h2 className="font-editorial text-[24px] sm:text-[26px] font-medium tracking-[-0.015em] text-[var(--ink)] mt-12 mb-5 pb-2 border-b border-[var(--hair)] first:mt-2">
+        {children}
+      </h2>
     ),
     h3: ({ children }) => (
-      <h3 className="text-xl font-bold mb-3 mt-4">{children}</h3>
+      <h3 className="font-editorial text-[20px] font-medium text-[var(--ink)] mt-7 mb-3">
+        {children}
+      </h3>
     ),
-    p: ({ children }) => {
-      return <p className="mb-0 leading-snug">{children}</p>;
-    },
+    p: ({ children }) => (
+      <p className="mb-3 leading-[1.68] text-[15px] text-[var(--ink2)] last:mb-0">
+        {children}
+      </p>
+    ),
     a: ({ href, children }) => {
-      const text = String(children);
+      const text = String(children).trim();
+      const lower = text.toLowerCase();
+      const isExternal = href?.startsWith("http");
+      const isPill = PILL_KEYWORDS.some((kw) => lower === kw || lower.includes(kw));
 
-      // Check if this is a button-style link
-      const isButton = ['abstract', 'arxiv', 'code', 'slides', 'poster', 'paper', 'data', 'website']
-        .some(keyword => text.toLowerCase().includes(keyword));
-
-      if (isButton) {
-        const buttonClass = getLinkButtonClass(text);
+      if (isPill) {
         return (
           <a
             href={href}
-            className={`${buttonClass} px-2 py-0.5 rounded-sm text-xs font-normal inline-block transition-colors mr-1`}
+            target={isExternal ? "_blank" : undefined}
+            rel={isExternal ? "noopener noreferrer" : undefined}
+            className="inline-flex items-center px-2.5 py-[2px] rounded-full bg-[var(--surface)] border border-[var(--hair)] text-[12px] font-medium text-[var(--ink2)] hover:border-[var(--accent)] hover:text-[var(--accent-text)] transition-colors mr-1.5 mt-1.5 no-underline align-middle"
           >
             {children}
           </a>
         );
       }
 
-      // Regular link (paper titles) - blue color from original site
       return (
-        <a href={href} className="text-[#4682B4] hover:underline font-bold">
+        <a
+          href={href}
+          target={isExternal ? "_blank" : undefined}
+          rel={isExternal ? "noopener noreferrer" : undefined}
+          className="editorial-link"
+        >
           {children}
         </a>
       );
     },
     ul: ({ children }) => (
       <ul
-        className="mb-4 pl-5"
-        style={{
-          listStyle: 'disc',
-          display: 'block'
-        }}
+        className={
+          isBib
+            ? "list-none pl-0 space-y-5 mb-6"
+            : "list-disc pl-5 space-y-2.5 mb-6 marker:text-[var(--mute)]"
+        }
       >
         {children}
       </ul>
     ),
     li: ({ children }) => (
       <li
-        className="leading-snug mb-2"
-        style={{
-          display: 'list-item'
-        }}
+        className={
+          isBib
+            ? "text-[14.5px] leading-[1.66] text-[var(--ink2)] pb-5 border-b border-[var(--hair)]/70 last:border-b-0 last:pb-0"
+            : "text-[15px] leading-[1.7] text-[var(--ink2)] pl-1"
+        }
       >
         {children}
       </li>
     ),
     hr: () => null,
     strong: ({ children }) => (
-      <strong className="font-bold">{children}</strong>
+      <strong className="font-semibold text-[var(--ink)]">{children}</strong>
     ),
     em: ({ children }) => (
-      <em className="italic">{children}</em>
+      <em className="italic text-[var(--mute)]">{children}</em>
     ),
   };
 

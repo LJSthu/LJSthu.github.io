@@ -1,24 +1,24 @@
-import Navigation from '@/components/Navigation';
-import MarkdownContent from '@/components/MarkdownContent';
-import { getMarkdownContent } from '@/lib/markdown';
+import type { Metadata } from "next";
+import SiteShell from "@/components/SiteShell";
+import MarkdownContent from "@/components/MarkdownContent";
+import { getMarkdownContent } from "@/lib/markdown";
+
+export const metadata: Metadata = {
+  title: "Teaching",
+  description: "Teaching experience of Jiashuo Liu.",
+};
 
 export default function TeachingPage() {
-  const { content } = getMarkdownContent('teaching');
+  const { content } = getMarkdownContent("teaching");
 
   return (
-    <div className="min-h-screen bg-white">
-      <div className="container mx-auto px-8 py-12 max-w-4xl">
-        <Navigation currentPage="Teaching" />
-        <MarkdownContent content={content} />
-
-        <p className="text-sm text-gray-600 mt-12">
-          Template adapted from{' '}
-          <a href="https://www.cs.princeton.edu/~danqic" className="text-blue-600 hover:underline">
-            Danqi Chen
-          </a>
-          's.
-        </p>
-      </div>
-    </div>
+    <SiteShell currentPage="Misc">
+      <header className="mb-8">
+        <h1 className="font-editorial text-[34px] sm:text-[40px] font-medium leading-[1.15] tracking-[-0.02em] text-[var(--ink)] mb-2.5">
+          Teaching
+        </h1>
+      </header>
+      <MarkdownContent content={content} />
+    </SiteShell>
   );
 }

@@ -58,7 +58,7 @@ title: Research
 
 * **RLoop: An Self-Improving Framework for Reinforcement Learning with Iterative Policy Initialization**\
   Zhiyuan Zeng, **Jiashuo Liu**, Zhangyue Yin, Ge Zhang, Wenhao Huang, Xipeng Qiu\
-  [paper](https://arxiv.org/abs/2511.04285) [code](https://github.com/vanderschaarlab/climb/tree/climb-dc-canonical)
+  [paper](https://arxiv.org/abs/2511.04285)
 
 * **AInsteinBench: Benchmarking Coding Agents on Scientific Repositories**\
   **Contributor**. ByteDance Seed, Princeton University\
@@ -74,6 +74,7 @@ title: Research
 * **The Generalization Spectrum: A Chromatographic Approach to Evaluating Learning Algorithms**\
   Jinghan Zhang, Zerui Cheng, Shiqi Chen, Ge Zhang, Wenhao Huang, **Jiashuo Liu**, Junxian He, Tianle Cai\
   *ICML'26: International Conference on Machine Learning*, 2026.\
+  [paper](https://arxiv.org/abs/2606.25450)\
   
 
 * **WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints**\
@@ -115,21 +116,16 @@ title: Research
   **Jiashuo Liu**, Peng Cui.\
   *KDD'25: SIGKDD Conference on Knowledge Discovery and Data Mining*, 2025.\
   [paper](https://dl.acm.org/doi/10.1145/3711896.3736560)
-  
-* **DRO: A Python Library for Distributionally Robust Optimization in Machine Learning**\
-  **Jiashuo Liu***, Tianyu Wang*, Henry Lam, Hongseok Namkoong, Jose Blanchet.\
-  *OPT'25: Optimization for Machine Learning; under review at JMLR*, 2025.\
-   [paper](https://arxiv.org/pdf/2505.23565) [code](https://github.com/namkoong-lab/dro)
 
 * **Topology-Aware Dynamic Reweighting for Distribution Shifts on Graph**\
   Weihuang Zheng*, **Jiashuo Liu***, Jiaxing Li, Jiayun Wu, Peng Cui, Youyong Kong.\
   *ICML'25: International Conference on Machine Learning*, 2025.\
    [paper](https://arxiv.org/abs/2406.01066)
 
-* **Exploring and Exploiting Data Heterogeneity in Recommendation**  
-  Zimu Wang, **Jiashuo Liu**, Hao Zou, Xingxuan Zhang, Yue He, Dongxu Liang, Peng Cui.  
-  *TKDD'25: ACM Transactions on Knowledge Discovery from Data*, 2025.  
-  [paper](https://futurex-ai.github.io/)
+* **Exploring and Exploiting Data Heterogeneity in Recommendation**\
+  Zimu Wang, **Jiashuo Liu**, Hao Zou, Xingxuan Zhang, Yue He, Dongxu Liang, Peng Cui.\
+  *TKDD'25: ACM Transactions on Knowledge Discovery from Data*, 2025.\
+  [paper](https://dl.acm.org/doi/10.1145/3737290) [arxiv](https://arxiv.org/abs/2305.15431)
 
 * **Going Beyond Static: Understanding Shifts with Time-Series Attribution**\
   **Jiashuo Liu**, Nabeel Seedat, Peng Cui, Mihaela van der Schaar.\
@@ -164,7 +160,7 @@ title: Research
 * **Stability Evaluation of Large Language Models via Distributional Perturbation Analysis**\
   **Jiashuo Liu**, Jiajin Li, Peng Cui, Jose Blanchet.\
   *NeurIPS'24 Workshop on Red Teaming GenAI*, 2024.\
-   [paper](./assets/neurips-workshop.pdf)
+   [paper](/neurips-workshop.pdf)
 
 * **Stability Evaluation via Distributional Perturbation Analysis**\
   (α-β order) Jose Blanchet*, Peng Cui*, Jiajin Li*, **Jiashuo Liu***.\
@@ -191,7 +187,7 @@ title: Research
   *CVPR'24: Conference on Computer Vision and Pattern Recognition*, 2024.\
    [paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distributionally_Generative_Augmentation_for_Fair_Facial_Attribute_Classification_CVPR_2024_paper.pdf)
 
-* **Rethinking the Evaluation Protocol of Domain Generalization**
+* **Rethinking the Evaluation Protocol of Domain Generalization**\
   Han Yu, Xingxuan Zhang, Renzhe Xu, **Jiashuo Liu**, Yue He, Peng Cui.\
   *CVPR'24: Conference on Computer Vision and Pattern Recognition*, 2024.\
    [paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Rethinking_the_Evaluation_Protocol_of_Domain_Generalization_CVPR_2024_paper.pdf)

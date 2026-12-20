@@ -7,7 +7,7 @@ title: Talks
 * **Data Heterogeneity Modeling for Trustworthy Machine Learning**\
 KDD'25 Tutorial — ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2025\
 Location: Toronto, Canada\
-[slides](./assets/KDD2025.pdf)
+[slides](/KDD2025.pdf)
 
 ---
 
@@ -44,7 +44,8 @@ Location: Shanghai\
 
 * **Generalizable Machine Learning via Inductive Modeling of Distribution Shifts**\
 Ubiquant\
-Location: Beijing
+Location: Beijing\
+[slides](/ubiquant.pdf)
 
 * **An Inductive Modeling of Distribution Shifts Enhances Trustworthy AI**\
 AI Trustworthiness and Risk Assessment Scientific Seminars (ATRASS#5)\
