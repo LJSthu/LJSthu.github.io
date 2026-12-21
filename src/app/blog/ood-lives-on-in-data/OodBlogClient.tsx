@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import PageViews from "@/components/PageViews";
 
 type Lang = "en" | "zh";
 
@@ -678,12 +679,19 @@ export default function OodBlogClient() {
       )}
 
       <footer className="mt-12 pt-6 border-t border-[var(--hair)] flex flex-wrap items-center justify-between gap-4 text-[14px] no-print">
-        <Link
-          href="/blog"
-          className="text-[var(--mute)] hover:text-[var(--ink)] transition-colors no-underline"
-        >
-          ← {lang === "zh" ? "全部文章" : "All writing"}
-        </Link>
+        <div className="flex items-center gap-3">
+          <Link
+            href="/blog"
+            className="text-[var(--mute)] hover:text-[var(--ink)] transition-colors no-underline"
+          >
+            ← {lang === "zh" ? "全部文章" : "All writing"}
+          </Link>
+          <PageViews
+            canonicalUrl="https://ljsthu.github.io/blog/ood-lives-on-in-data/"
+            lang={lang}
+            className="before:content-['·'] before:mr-3 before:text-[#C5C0B6]"
+          />
+        </div>
 
         <a
           href="https://x.com/liujiashuo77/status/2134673348743532868"
