@@ -125,7 +125,7 @@ title: Research
 * **Going Beyond Static: Understanding Shifts with Time-Series Attribution**\
   **Jiashuo Liu**, Nabeel Seedat, Peng Cui, Mihaela van der Schaar.\
   *ICLR'25: International Conference on Learning Representations*, 2025.\
-   [paper](https://openreview.net/pdf?id=XQlccqJpCC)
+   [paper](https://openreview.net/pdf?id=XQlccqJpCC) [code](https://github.com/LJSthu/TSSA)
 
 * **Position: What's the next frontier for Data-centric AI? Data Savvy Agents!**\
   Nabeel Seedat*, **Jiashuo Liu***, Mihaela van der Schaar.\
@@ -155,7 +155,7 @@ title: Research
 * **Stability Evaluation via Distributional Perturbation Analysis**\
   (α-β order) Jose Blanchet*, Peng Cui*, Jiajin Li*, **Jiashuo Liu***.\
   *ICML'24: International Conference on Machine Learning; invited talk at INFORMS'24 DRO Workshop*, 2024.\
-   [paper](https://arxiv.org/abs/2405.03198.pdf)
+   [paper](https://arxiv.org/abs/2405.03198.pdf) [code](https://github.com/LJSthu/OTEvaluation)
 
 * **Geometry-Calibrated DRO: Combating Over-Pessimism with Free Energy Implications**\
   **Jiashuo Liu**, Jiayun Wu, Tianyu Wang, Hao Zou, Bo Li, Peng Cui.\
@@ -176,7 +176,7 @@ title: Research
 * **Measure the Predictive Heterogeneity**\
   **Jiashuo Liu***, Jiayun Wu*, Renjie Pi, Renzhe Xu, Xingxuan Zhang, Bo Li, Peng Cui.\
   *ICLR'23: International Conference on Learning Representations*, 2023.\
-   [paper](https://openreview.net/pdf?id=g2oB_k-18b)
+   [paper](https://openreview.net/pdf?id=g2oB_k-18b) [code](https://github.com/LJSthu/PredictiveHeterogeneity)
 
 * **Distributionally Robust Learning with Stable Adversarial Training**\
   **Jiashuo Liu**, Zheyan Shen, Peng Cui, Linjun Zhou, Kun Kuang, Bo Li.\
