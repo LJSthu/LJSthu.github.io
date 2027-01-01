@@ -122,11 +122,6 @@ title: Research
   *ICML'25: International Conference on Machine Learning*, 2025.\
    [paper](https://arxiv.org/abs/2406.01066)
 
-* **Exploring and Exploiting Data Heterogeneity in Recommendation**\
-  Zimu Wang, **Jiashuo Liu**, Hao Zou, Xingxuan Zhang, Yue He, Dongxu Liang, Peng Cui.\
-  *TKDD'25: ACM Transactions on Knowledge Discovery from Data*, 2025.\
-  [paper](https://dl.acm.org/doi/10.1145/3737290) [arxiv](https://arxiv.org/abs/2305.15431)
-
 * **Going Beyond Static: Understanding Shifts with Time-Series Attribution**\
   **Jiashuo Liu**, Nabeel Seedat, Peng Cui, Mihaela van der Schaar.\
   *ICLR'25: International Conference on Learning Representations*, 2025.\
