@@ -69,8 +69,7 @@ title: Research
 * **The Generalization Spectrum: A Chromatographic Approach to Evaluating Learning Algorithms**\
   Jinghan Zhang, Zerui Cheng, Shiqi Chen, Ge Zhang, Wenhao Huang, **Jiashuo Liu**, Junxian He, Tianle Cai\
   *ICML'26: International Conference on Machine Learning*, 2026.\
-  [paper](https://arxiv.org/abs/2606.25450)\
-  
+  [paper](https://arxiv.org/abs/2606.25450)
 
 * **WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints**\
   **Contributor**. ByteDance Seed, Humanlaya Data\
