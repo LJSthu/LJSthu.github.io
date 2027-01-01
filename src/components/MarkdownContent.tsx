@@ -37,6 +37,14 @@ export default function MarkdownContent({
         {children}
       </h3>
     ),
+    blockquote: ({ children }) =>
+      isBib ? (
+        <aside className="mt-3 border-l-2 border-[var(--hair)] pl-3.5 [&>p]:text-[14px] [&>p]:leading-relaxed">
+          {children}
+        </aside>
+      ) : (
+        <blockquote>{children}</blockquote>
+      ),
     p: ({ children }) => (
       <p className="mb-3 leading-[1.68] text-[15px] text-[var(--ink2)] last:mb-0">
         {children}

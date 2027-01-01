@@ -37,19 +37,9 @@ title: Research
 
 ## Recent Preprints
 
-* **Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies**\
-  **Contributor**. Shanghai Jiao Tong University, ByteDance, MIT, Tsinghua University\
-   [paper](https://arxiv.org/pdf/2605.03596) [data](https://huggingface.co/Workspace-Bench/datasets)
-
-
 * **LLM Swiss Round: Aggregating Multi-Benchmark Performance via Competitive Swiss-System Dynamics**\
   **Jiashuo Liu**, Jiayun Wu, Chunjie Wu, Jingkai Liu, Zaiyuan Wang, Huan Zhou, Wenhao Huang, Hongseok Namkoong\
    [paper](https://arxiv.org/pdf/2512.21010)
-
-
-* **Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning**\
-  Jiayun Wu, **Jiashuo Liu**†, Zhiyuan Zeng, Tianyang Zhan, Tianle Cai, Wenhao Huang\
-   [paper](https://arxiv.org/pdf/2512.19920)
 
 * **CryptoBench: A Dynamic Benchmark for Expert-Level Evaluation of LLM Agents in Cryptocurrency**\
   **Core Contributor**. Princeton University etc.\
@@ -64,12 +54,17 @@ title: Research
   **Contributor**. ByteDance Seed, Princeton University\
    [paper](https://arxiv.org/pdf/2512.21373) [website](https://github.com/ByteDance-Seed/AInsteinBench)
 
-* **LPFQA: A Long-Tail Professional Forum-based Benchmark for LLM Evaluation**\
-  Liya Zhu, Peizhuang Cong, Aowei Ji, Wenya Wu, Jiani Hou, Chunjie Wu, Xiang Gao, Jingkai Liu, Zhou Huan, Xuelei Sun, Yang Yang, Jianpeng Jiao, Liang Hu, Xinjie Chen, **Jiashuo Liu**, Jingzhe Ding, Tong Yang, Zaiyuan Wang, Ge Zhang, Wenhao Huang\
-  [paper](https://arxiv.org/abs/2511.06346)
-
-
 ## Publications
+
+* **Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies**\
+  **Contributor**. Shanghai Jiao Tong University, ByteDance, MIT, Tsinghua University\
+  *NeurIPS'26: Neural Information Processing Systems, Evaluations and Datasets Track*, 2026.\
+   [paper](https://arxiv.org/pdf/2605.03596) [poster](https://neurips.cc/virtual/2026/poster/139133) [data](https://huggingface.co/Workspace-Bench/datasets)
+
+* **LPFQA: A Long-Tail Professional Forum-based Benchmark for LLM Evaluation**\
+  Liya Zhu, Peizhuang Cong, Jingzhe Ding, Aowei Ji, Wenya Wu, Jiani Hou, Chunjie Wu, Xiang Gao, Jingkai Liu, Zhou Huan, XueLei Sun, Yang Yang, Jianpeng Jiao, Liang Hu, Xinjie Chen, **Jiashuo Liu**, Tong Yang, Zaiyuan Wang, Ge Zhang, Wenhao Huang\
+  *EMNLP'26: Conference on Empirical Methods in Natural Language Processing*, 2026.\
+  [paper](https://aclanthology.org/2026.emnlp-main.1741/) [arXiv](https://arxiv.org/abs/2511.06346)
 
 * **The Generalization Spectrum: A Chromatographic Approach to Evaluating Learning Algorithms**\
   Jinghan Zhang, Zerui Cheng, Shiqi Chen, Ge Zhang, Wenhao Huang, **Jiashuo Liu**, Junxian He, Tianle Cai\
@@ -99,6 +94,11 @@ title: Research
   **Contributor**. ByteDance Seed, Peking University\
   *ICLR'26: International Conference on Learning Representations*, 2026.\
   [paper](https://www.arxiv.org/abs/2511.10984) [data](https://github.com/ByteDance-Seed/DiscoX)
+
+* **Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning**\
+  Jiayun Wu, **Jiashuo Liu**†, Zhiyuan Zeng, Tianyang Zhan, Tianle Cai, Wenhao Huang\
+  *ICLR'26 Workshop on Agentic AI in the Wild: From Hallucinations to Reliable Autonomy*, 2026.\
+   [paper](https://arxiv.org/pdf/2512.19920) [poster](https://iclr.cc/virtual/2026/10021099)
 
 * **DRO: A Python Library for Distributionally Robust Optimization in Machine Learning**\
   **Jiashuo Liu***, Tianyu Wang*, Henry Lam, Hongseok Namkoong, Jose Blanchet.\
@@ -147,15 +147,14 @@ title: Research
   *NeurIPS'24 Workshop on Table Representation Learning*, 2024.\
    [paper](https://www.arxiv.org/pdf/2410.07395) [website](https://www.marktechpost.com/2024/10/30/this-ai-paper-explores-how-large-language-model-embeddings-enhance-adaptability-in-predictive-modeling-for-shifting-tabular-data-environments/) [code](https://github.com/namkoong-lab/LLM-Tabular-Shifts)
 
-* **Stability Evaluation of Large Language Models via Distributional Perturbation Analysis**\
-  **Jiashuo Liu**, Jiajin Li, Peng Cui, Jose Blanchet.\
-  *NeurIPS'24 Workshop on Red Teaming GenAI*, 2024.\
-   [paper](/neurips-workshop.pdf)
-
 * **Stability Evaluation via Distributional Perturbation Analysis**\
   (α-β order) Jose Blanchet*, Peng Cui*, Jiajin Li*, **Jiashuo Liu***.\
   *ICML'24: International Conference on Machine Learning; invited talk at INFORMS'24 DRO Workshop*, 2024.\
    [paper](https://arxiv.org/abs/2405.03198.pdf) [code](https://github.com/LJSthu/OTEvaluation)
+
+  > *NeurIPS 2024 Workshop on Red Teaming GenAI*\
+  > [Stability Evaluation of Large Language Models via Distributional Perturbation Analysis](/neurips-workshop.pdf)\
+  > **Jiashuo Liu**, Jiajin Li, Peng Cui, Jose Blanchet.
 
 * **Geometry-Calibrated DRO: Combating Over-Pessimism with Free Energy Implications**\
   **Jiashuo Liu**, Jiayun Wu, Tianyu Wang, Hao Zou, Bo Li, Peng Cui.\
