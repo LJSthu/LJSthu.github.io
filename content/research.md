@@ -137,11 +137,6 @@ title: Research
   *Survey Paper*, 2021.\
    [paper](https://arxiv.org/abs/2108.13624)
 
-* **AdaptSel: Adaptive Selection of Biased and Debiased Recommendation Models for Varying Test Environments**\
-  Zimu Wang, Hao Zou, **Jiashuo Liu**, Jiayun Wu, Pengfei Tian, Yue He, Peng Cui.\
-  *TKDD'24: ACM Transactions on Knowledge Discovery from Data*, 2024.\
-   [paper](https://dl.acm.org/doi/pdf/10.1145/3706637)
-
 * **Bridging Multicalibration and Out-of-distribution Generalization Beyond Covariate Shift**\
   Jiayun Wu, **Jiashuo Liu**, Peng Cui, Zhiwei Steven Wu.\
   *NeurIPS'24: Neural Information Processing Systems*, 2024.\
@@ -172,36 +167,11 @@ title: Research
   *AISTATS'24: International Conference on Artificial Intelligence and Statistics*, 2024.\
    [paper](https://arxiv.org/pdf/2206.02990)
 
-* **Domain-wise Data Acquisition to Improve Performance under Distribution Shift**\
-  Yue He, Dongbai Li, Pengfei Tian, Han Yu, **Jiashuo Liu**, Hao Zou, Peng Cui.\
-  *ICML'24: International Conference on Machine Learning*, 2024.\
-   [paper](https://openreview.net/pdf?id=0j28mmQ023)
-
-* **Distributionally Generative Augmentation for Fair Facial Attribute Classification**\
-  Fengda Zhang, Qianpei He, Kun Kuang, **Jiashuo Liu**, Long Chen, Chao Wu, Jun Xiao, Hanwang Zhang.\
-  *CVPR'24: Conference on Computer Vision and Pattern Recognition*, 2024.\
-   [paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Distributionally_Generative_Augmentation_for_Fair_Facial_Attribute_Classification_CVPR_2024_paper.pdf)
-
-* **Rethinking the Evaluation Protocol of Domain Generalization**\
-  Han Yu, Xingxuan Zhang, Renzhe Xu, **Jiashuo Liu**, Yue He, Peng Cui.\
-  *CVPR'24: Conference on Computer Vision and Pattern Recognition*, 2024.\
-   [paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_Rethinking_the_Evaluation_Protocol_of_Domain_Generalization_CVPR_2024_paper.pdf)
-
-* **Towards Robust Out-of-Distribution Generalization Bounds via Sharpness**\
-  Yingtian Zou, Kenji Kawaguchi, Yingnan Liu, **Jiashuo Liu**, Mong-Li Lee, Wynne Hsu.\
-  *ICLR'24 (Spotlight): International Conference on Learning Representations*, 2024.\
-   [paper](https://openreview.net/pdf?id=tPEwSYPtAC)
-
 * **On the Need of a Modeling Language for Distribution Shifts: Illustrations on Tabular Datasets**\
   **Jiashuo Liu***, Tianyu Wang*, Peng Cui, Hongseok Namkoong.\
   *Management Science (2026); INFORMS'24 Workshop on Data Science (full paper, 2024); NeurIPS'23 Datasets & Benchmarks (2023)*.\
   *Selected as the Favorite Paper by Two Sigma (9/3500)*\
    [paper](https://arxiv.org/abs/2307.05284) [code](https://github.com/namkoong-lab/whyshift) [website](https://www.twosigma.com/articles/neurips-2023-our-favorite-papers-on-llms-statistical-learning-and-more/)
-
-* **Offline Policy Evaluation in Large Action Spaces via Outcome-Oriented Action Grouping**\
-  Jie Peng, Hao Zou, **Jiashuo Liu**, Shaoming Li, Yibao Jiang, Jian Pei, Peng Cui.\
-  *WWW'23: The ACM Web Conference*, 2023.\
-   [paper](https://dl.acm.org/doi/pdf/10.1145/3543507.3583448)
 
 * **Measure the Predictive Heterogeneity**\
   **Jiashuo Liu***, Jiayun Wu*, Renjie Pi, Renzhe Xu, Xingxuan Zhang, Bo Li, Peng Cui.\
@@ -218,16 +188,6 @@ title: Research
   *NeurIPS'22 (Spotlight): Neural Information Processing Systems*, 2022.\
    [paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/da535999561b932f56efdd559498282e-Paper-Conference.pdf)
 
-* **Towards the ultimate PMT waveform analysis for neutrino and dark matter experiments**\
-  Dacheng Xu, Benda Xu, Erjin Bao, Yiyang Wu, Aiqiang Zhang, Yuyi Wang, Geliang Zhang, Yu Xu, Ziyi Guo, Jihui Pei, Hanyang Mao, **Jiashuo Liu**, Zhe Wang, Shaomin Chen.\
-  *JINST'22: Journal of Instrumentation*, 2022.
-  
-
-* **Invariant Preference Learning for General Debiasing in Recommendation**\
-  Zimu Wang, Yue He, **Jiashuo Liu**, Wenchao Zou, Philip Yu, Peng Cui.\
-  *KDD'22: SIGKDD Conference on Knowledge Discovery and Data Mining*, 2022.\
-   [paper](https://dl.acm.org/doi/pdf/10.1145/3534678.3539439)
-
 * **Kernelized Heterogeneous Risk Minimization**\
   **Jiashuo Liu***, Zheyuan Hu*, Peng Cui, Bo Li, Zheyan Shen.\
   *NeurIPS'21: Neural Information Processing Systems*, 2021.\
@@ -242,20 +202,3 @@ title: Research
   **Jiashuo Liu**, Zheyan Shen, Peng Cui, Linjun Zhou, Kun Kuang, Bo Li, Yishi Lin.\
   *AAAI'21: AAAI Conference on Artificial Intelligence*, 2021.\
    [paper](https://ojs.ai/index.php/AAAI/article/view/17050) [code](https://github.com/LJSthu/StableAL)
-
-* **Triple Generative Adversarial Networks**\
-  Chongxuan Li, Kun Xu, Jun Zhu, **Jiashuo Liu**, Bo Zhang.\
-  *TPAMI'21: IEEE Transactions on Pattern Analysis and Machine Intelligence*, 2021.\
-  
-
-* **Signed Graph Neural Network with Latent Groups**\
-  Haoxin Liu, Ziwei Zhang, Peng Cui, Yafeng Zhang, Qiang Cui, **Jiashuo Liu**, Wenwu Zhu.\
-  *KDD'21: SIGKDD Conference on Knowledge Discovery and Data Mining*, 2021.\
-   [paper](https://dl.acm.org/doi/10.1145/3447548.3467355)
-
-* **Stable Learning via Differentiated Variable Decorrelation**\
-  Zheyan Shen, Peng Cui, **Jiashuo Liu**, Tong Zhang, Bo Li, Zhitang Chen.\
-  *KDD'20: SIGKDD Conference on Knowledge Discovery and Data Mining*, 2020.\
-   [paper](https://dl.acm.org/doi/10.1145/3394486.3403269)
-
-

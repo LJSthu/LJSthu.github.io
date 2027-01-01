@@ -1,7 +1,7 @@
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 import { BLOG_POSTS } from "@/data/posts";
-import { ArrowUpRight, FileText, Github, GraduationCap, Mail } from "lucide-react";
+import { ArrowUpRight, Github, GraduationCap, Mail } from "lucide-react";
 
 const SELECTED_PAPERS = [
   {
@@ -130,13 +130,6 @@ export default function Home() {
             >
               <XIcon className="w-3 h-3" />
               <span>X</span>
-            </a>
-            <a
-              href="/jiashuo_cv_latest.pdf"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--surface)] border border-[var(--hair)] text-[var(--ink2)] hover:border-[var(--ink)] hover:text-[var(--ink)] transition-colors no-underline"
-            >
-              <FileText className="w-3.5 h-3.5" />
-              <span>CV</span>
             </a>
           </div>
         </div>
