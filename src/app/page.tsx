@@ -90,6 +90,14 @@ export default function Home() {
               and spent time as a visiting student researcher at Stanford University and the University of
               Cambridge, working on out-of-distribution generalization and distributionally robust optimization.
             </p>
+            <p>
+              In my spare time, I write{" "}
+              <Link href="/blog" className="editorial-link">
+                technical blog posts
+              </Link>{" "}
+              and make games for my wife. With guidance from Astra and Neon, I’m also revisiting my papers
+              from a few years ago to refine the ideas and algorithms behind them.
+            </p>
           </div>
 
           {/* Contact & Social Row */}
