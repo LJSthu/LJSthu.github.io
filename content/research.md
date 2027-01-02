@@ -2,10 +2,6 @@
 title: Research
 ---
 
-## Research interests
-- **Next-Gen LLM Evaluation**
-- *Previous Interests*: Out-of-Distribution Generalization, Distributionally Robust Optimization
-
 ## Recent Highlights
 
 * **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
