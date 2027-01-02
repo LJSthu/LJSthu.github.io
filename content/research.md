@@ -147,9 +147,10 @@ title: Research
   *ICML'24: International Conference on Machine Learning; invited talk at INFORMS'24 DRO Workshop*, 2024.\
    [paper](https://arxiv.org/abs/2405.03198.pdf) [code](https://github.com/LJSthu/OTEvaluation)
 
+  > **Stability Evaluation of Large Language Models via Distributional Perturbation Analysis**\
+  > **Jiashuo Liu**, Jiajin Li, Peng Cui, Jose Blanchet.\
   > *NeurIPS 2024 Workshop on Red Teaming GenAI*\
-  > [Stability Evaluation of Large Language Models via Distributional Perturbation Analysis](/neurips-workshop.pdf)\
-  > **Jiashuo Liu**, Jiajin Li, Peng Cui, Jose Blanchet.
+  > [paper](/neurips-workshop.pdf)
 
 * **Geometry-Calibrated DRO: Combating Over-Pessimism with Free Energy Implications**\
   **Jiashuo Liu**, Jiayun Wu, Tianyu Wang, Hao Zou, Bo Li, Peng Cui.\
@@ -177,6 +178,11 @@ title: Research
   *TKDE'22: IEEE Transactions on Knowledge and Data Engineering*, 2022.\
    [paper](https://ieeexplore.ieee.org/document/9961896) [code](https://github.com/LJSthu/StableAL)
 
+  > **Stable Adversarial Learning under Distributional Shifts**\
+  > **Jiashuo Liu**, Zheyan Shen, Peng Cui, Linjun Zhou, Kun Kuang, Bo Li, Yishi Lin.\
+  > *Conference version · AAAI'21: AAAI Conference on Artificial Intelligence*, 2021.\
+  > [paper](https://ojs.ai/index.php/AAAI/article/view/17050) [code](https://github.com/LJSthu/StableAL)
+
 * **Distributionally Robust Optimization with Data Geometry**\
   **Jiashuo Liu***, Jiayun Wu*, Bo Li, Peng Cui.\
   *NeurIPS'22 (Spotlight): Neural Information Processing Systems*, 2022.\
@@ -191,8 +197,3 @@ title: Research
   **Jiashuo Liu**, Zheyuan Hu, Peng Cui, Bo Li, Zheyan Shen.\
   *ICML'21: International Conference on Machine Learning*, 2021.\
    [paper](http://proceedings.mlr.press/v139/liu21h/liu21h.pdf) [code](https://github.com/LJSthu/HRM)
-
-* **Stable Adversarial Learning under Distributional Shifts**\
-  **Jiashuo Liu**, Zheyan Shen, Peng Cui, Linjun Zhou, Kun Kuang, Bo Li, Yishi Lin.\
-  *AAAI'21: AAAI Conference on Artificial Intelligence*, 2021.\
-   [paper](https://ojs.ai/index.php/AAAI/article/view/17050) [code](https://github.com/LJSthu/StableAL)
