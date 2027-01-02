@@ -180,7 +180,7 @@ title: Research
 * **Distributionally Robust Optimization with Data Geometry**\
   **Jiashuo Liu***, Jiayun Wu*, Bo Li, Peng Cui.\
   *NeurIPS'22 (Spotlight): Neural Information Processing Systems*, 2022.\
-   [paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/da535999561b932f56efdd559498282e-Paper-Conference.pdf)
+   [paper](https://proceedings.neurips.cc/paper_files/paper/2022/file/da535999561b932f56efdd559498282e-Paper-Conference.pdf) [code](https://github.com/LJSthu/GDRO)
 
 * **Kernelized Heterogeneous Risk Minimization**\
   **Jiashuo Liu***, Zheyuan Hu*, Peng Cui, Bo Li, Zheyan Shen.\
