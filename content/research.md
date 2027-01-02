@@ -11,6 +11,7 @@ title: Research
 * **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
   Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, **Jiashuo Liu**†, James Zou†\
   *Technical Report*, 2026.\
+  *ICLR'27: International Conference on Learning Representations*, 2027.\
    [paper](https://arxiv.org/pdf/2605.13909)  [website](https://terms-bench.github.io)
 
 
@@ -55,6 +56,12 @@ title: Research
    [paper](https://arxiv.org/pdf/2512.21373) [website](https://github.com/ByteDance-Seed/AInsteinBench)
 
 ## Publications
+
+* **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
+  Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, **Jiashuo Liu**†, James Zou†\
+  *Technical Report*, 2026.\
+  *ICLR'27: International Conference on Learning Representations*, 2027.\
+   [paper](https://arxiv.org/pdf/2605.13909)  [website](https://terms-bench.github.io)
 
 * **Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies**\
   **Contributor**. Shanghai Jiao Tong University, ByteDance, MIT, Tsinghua University\

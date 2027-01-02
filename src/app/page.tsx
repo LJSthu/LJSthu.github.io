@@ -7,7 +7,7 @@ const SELECTED_PAPERS = [
   {
     title: "TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate",
     meta: "Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, Jiashuo Liu†, James Zou†",
-    venue: "Technical Report, 2026",
+    venue: "ICLR 2027",
     links: [
       { label: "paper", href: "https://arxiv.org/pdf/2605.13909" },
       { label: "website", href: "https://terms-bench.github.io" },
