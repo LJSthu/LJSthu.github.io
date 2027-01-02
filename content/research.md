@@ -6,21 +6,18 @@ title: Research
 
 * **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
   Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, **Jiashuo Liu**†, James Zou†\
-  *Technical Report*, 2026.\
   *ICLR'27: International Conference on Learning Representations*, 2027.\
    [paper](https://arxiv.org/pdf/2605.13909)  [website](https://terms-bench.github.io)
 
 
 * **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
   **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
-  *Technical Report*, 2025.\
   *ICLR'26: International Conference on Learning Representations*, 2026.\
    [paper](https://arxiv.org/abs/2508.11987) [data](https://huggingface.co/datasets/futurex-ai/Futurex-Online) [website](https://futurex-ai.github.io/) 
 
 
 * **FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning**\
   **Core Contributor**. ByteDance Seed, Columbia Business School.\
-  *Technical Report*, 2025.\
   *ICLR'26: International Conference on Learning Representations*, 2026.\
   *Reported in Minimax-M2 and Kimi-K2-thinking*\
    [paper](https://arxiv.org/abs/2509.13160)  [data](https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp) [website](https://randomtutu.github.io/FinSearchComp/)
@@ -40,7 +37,6 @@ title: Research
 
 * **CryptoBench: A Dynamic Benchmark for Expert-Level Evaluation of LLM Agents in Cryptocurrency**\
   **Core Contributor**. Princeton University etc.\
-  *Technical Report*, 2025.\
    [paper](https://arxiv.org/pdf/2512.00417v2)
 
 * **RLoop: An Self-Improving Framework for Reinforcement Learning with Iterative Policy Initialization**\
@@ -55,7 +51,6 @@ title: Research
 
 * **TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate**\
   Erica Zhang, Fangzhao Zhang, Aneesh Pappu, Batu El, Jose Blanchet, Susan Athey, **Jiashuo Liu**†, James Zou†\
-  *Technical Report*, 2026.\
   *ICLR'27: International Conference on Learning Representations*, 2027.\
    [paper](https://arxiv.org/pdf/2605.13909)  [website](https://terms-bench.github.io)
 
@@ -81,13 +76,11 @@ title: Research
 
 * **FutureX: An Advanced Live Benchmark for LLM Agents in Future Prediction**\
   **Project Lead**. ByteDance Seed, Fudan University, Stanford University, Princeton University.\
-  *Technical Report*, 2025.\
   *ICLR'26: International Conference on Learning Representations*, 2026.\
    [paper](https://arxiv.org/abs/2508.11987) [data](https://huggingface.co/datasets/futurex-ai/Futurex-Online) [website](https://futurex-ai.github.io/) 
 
 * **FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning**\
   **Core Contributor**. ByteDance Seed, Columbia Business School.\
-  *Technical Report*, 2025.\
   *ICLR'26: International Conference on Learning Representations*, 2026.\
   *Reported in Minimax-M2 and Kimi-K2-thinking*\
    [paper](https://arxiv.org/abs/2509.13160)  [data](https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp) [website](https://randomtutu.github.io/FinSearchComp/)
